@@ -1,0 +1,150 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <main>
+    {/* Hero Section */}
+    <section class="bg-blue-900 text-white py-20">
+      <div class="container mx-auto text-center px-4">
+        <img src="/logo.jpg" alt="Pragya Industries Logo" class="h-24 mx-auto mb-4 brightness-0 invert" />
+        <h1 class="text-5xl font-bold mb-4">PRAGYA INDUSTRIES</h1>
+        <p class="text-xl">Manufacturing Excellence in Transformer Tanks</p>
+        <p class="text-lg mt-2">Bhopal, Madhya Pradesh, India</p>
+        <a href="#contact" class="mt-8 inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition">Get in Touch</a>
+      </div>
+    </section>
+
+    {/* About Section */}
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">About Our Business</h2>
+        <div class="max-w-3xl mx-auto">
+          <p class="text-lg mb-4">Founded in January 2021, we paused operations due to COVID-19 and resumed in 2022. We focus on manufacturing distribution transformer tanks and, as of January 2023, power transformer tanks from 1 MVA to 50 MVA.</p>
+          <p class="text-lg mb-4">Our 10,000 sq. ft. facility includes an 8,000 sq. ft. workshop. With a skilled workforce of 22, we scale based on project needs. We are planning to add a shot blasting and painting unit.</p>
+          <div class="grid md:grid-cols-3 gap-4 mt-8 text-center">
+            <div class="bg-blue-50 p-4 rounded">
+              <p class="text-2xl font-bold text-blue-900">FY 2023-24</p>
+              <p>₹2.30 Cr Turnover</p>
+            </div>
+            <div class="bg-blue-50 p-4 rounded">
+              <p class="text-2xl font-bold text-blue-900">FY 2024-25</p>
+              <p>₹3.57 Cr Turnover</p>
+            </div>
+            <div class="bg-blue-50 p-4 rounded">
+              <p class="text-2xl font-bold text-blue-900">Goal 2025-26</p>
+              <p>₹5.5 Cr Turnover</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Why Choose Us Section */}
+    <section class="py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Why Choose Us</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white p-6 rounded shadow">
+            <h3 class="text-xl font-bold text-orange-500 mb-2">Commitment to Work</h3>
+            <p>Productivity is a result of commitment to excellence, intelligent planning, and focus.</p>
+          </div>
+          <div class="bg-white p-6 rounded shadow">
+            <h3 class="text-xl font-bold text-orange-500 mb-2">Solid Teamwork</h3>
+            <p>A great team and smooth workflow are the keys to rapid growth and triumph.</p>
+          </div>
+          <div class="bg-white p-6 rounded shadow">
+            <h3 class="text-xl font-bold text-orange-500 mb-2">Standard of Excellence</h3>
+            <p>Sincere effort, skillful execution, and seeing obstacles as opportunities.</p>
+          </div>
+          <div class="bg-white p-6 rounded shadow">
+            <h3 class="text-xl font-bold text-orange-500 mb-2">Cost Effective</h3>
+            <p>Producing the most economical outcome for our consumers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Products Section */}
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Our Products</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="text-center">
+            <img src="/transformer-tank.jpg" alt="Transformer Tank" class="mx-auto rounded shadow-lg max-w-full h-auto" onerror="this.src='https://via.placeholder.com/400x300?text=Transformer+Tank'"/>
+            <h3 class="text-2xl font-semibold mt-4">Transformer Tank</h3>
+          </div>
+          <div class="text-center">
+            <img src="/power-transformer-tank.jpg" alt="Power Transformer Tank" class="mx-auto rounded shadow-lg max-w-full h-auto" onerror="this.src='https://via.placeholder.com/400x300?text=Power+Transformer+Tank'"/>
+            <h3 class="text-2xl font-semibold mt-4">Power Transformer Tank</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Team Section */}
+    <section class="py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Our Creative Team</h2>
+        <div class="max-w-2xl mx-auto bg-white p-8 rounded shadow">
+          <h3 class="text-3xl font-bold">Shivansh Singh</h3>
+          <p class="text-orange-500 text-xl mb-4">Proprietor / Owner</p>
+          <p class="mb-4">B.Tech Mechanical Engineering (Pune) & Master in Product Development (Sweden). 3 years at Aditya Birla as Maintenance Engineer, 1 year as Design Engineer.</p>
+          <p class="mb-4">Leads a team of 30: Marketing/Finance Head, Production Manager, Admin, Store Supervisor, 6 Field Operators, 12 Welders, 2 Unskilled, 2 Security.</p>
+          <p class="font-semibold text-blue-900 italic">"Opportunity can be created by chasing the quality of the product."</p>
+        </div>
+      </div>
+    </section>
+
+    {/* Machines Section */}
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Our Machinery</h2>
+        <div class="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+          <ul class="list-disc list-inside space-y-1">
+            <li>Hydraulic Shearing Machine (2.5m, 6mm)</li>
+            <li>Hydraulic Bending Machine (2.5m, 6mm)</li>
+            <li>Power Press 50 Tons</li>
+            <li>Power Press 10 Tons</li>
+            <li>Lath Machine</li>
+            <li>Vacuum Pressure Tester</li>
+            <li>4 Drill Machines</li>
+            <li>2 Pug Machines</li>
+            <li>6 CO2 Welding Machines</li>
+          </ul>
+          <ul class="list-disc list-inside space-y-1">
+            <li>4 Manual Welding (400 amp)</li>
+            <li>3 Manual Welding (200 amp)</li>
+            <li>6 Hand Grinders</li>
+            <li>Crane 15 Tons</li>
+            <li>2 Cranes 5 Tons</li>
+            <li>2 Cutters</li>
+            <li>Plasma Cutting Machine</li>
+            <li>2 Air Compressors</li>
+            <li>Weighing Machine</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    {/* Contact Section */}
+    <section id="contact" class="py-16 bg-gray-200">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Contact Us</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-2xl font-semibold mb-4">Our Address</h3>
+            <p class="text-lg">Pragya Industries</p>
+            <p class="text-lg">Bhopal, Madhya Pradesh</p>
+            <p class="text-lg">India</p>
+            <p class="text-lg mt-4">Email: info@pragyaindustries.in</p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold mb-4">Find Us</h3>
+            <p class="text-gray-600">Located in Bhopal, Madhya Pradesh, India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>

@@ -1,0 +1,27 @@
+---
+export interface Props {
+  title?: string;
+}
+const { title = "Pragya Industries - Transformer Tank Manufacturers" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .bg-blue-900 { background-color: #1E3A8A; }
+      .text-blue-900 { color: #1E3A8A; }
+      .bg-orange-500 { background-color: #F59E0B; }
+      .hover\:bg-orange-600:hover { background-color: #D97706; }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <slot />
+  </body>
+</html>
